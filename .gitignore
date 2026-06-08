@@ -1,0 +1,4 @@
+# Ignore everything in the home directory except project plans
+*
+!.gitignore
+!PLAN.md
